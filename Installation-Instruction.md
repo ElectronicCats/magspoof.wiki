@@ -39,7 +39,7 @@ This repository contains support for the following Electronic Cats Arduino-compa
 
 **Install SAMD support**
 
-You must install the boards SAMD of Arduino (versions 1.6.11 o further) 
+You must install the boards SAMD of Arduino (versions 1.6.11 or further) 
 
 In the menú bar select tools --> boards --> Board Manager --> Arduino SAMD Boards 32 bit M0.
 
