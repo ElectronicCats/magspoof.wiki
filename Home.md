@@ -6,7 +6,7 @@
  </p>
 </a>
 
-                                          Find yours in our official store!
+                                             Find yours in our official store!
 
 <a href="https://electroniccats.com/producto/magspoof-v3/">
   <p align="center">
