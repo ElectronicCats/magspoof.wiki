@@ -1,4 +1,4 @@
-# Welcome to the MagSpoof V3 wiki!
+# Welcome to the MagSpoof Electronic Cats wiki!
 
 <a href="https://github.com/ElectronicCats/magspoof/wiki">
  <p align="center">
