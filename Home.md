@@ -1,9 +1,13 @@
 # Welcome to the MagSpoof Electronic Cats wiki!
 
 <a href="https://github.com/ElectronicCats/magspoof/wiki">
- <p align="center">
-  <img src="https://hackster.imgix.net/uploads/attachments/1067943/_Be6qpIYcQj.blob?auto=compress%2Cformat&w=900&h=675&fit=min" height="600" />
- </p>
+ <p1 align="center">
+  <img src="https://github.com/ElectronicCats/magspoof/assets/122187221/512cbf42-5111-4d4b-96b9-c0e5b9d3bad7" height="300" />
+ </p1>
+
+ <p2 align="center">
+  <img src="https://github.com/ElectronicCats/magspoof/assets/122187221/2ee28496-1aa1-4534-b459-5c4312e0560c" height="300" />
+ </p2>
 </a>
 
                                              Find yours in our official store!
