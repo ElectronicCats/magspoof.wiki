@@ -1,5 +1,7 @@
 # Welcome to the MagSpoof Electronic Cats wiki!
 
+Here you will find all the information you need to get started emulating magstripe cards.
+
 <a href="https://github.com/ElectronicCats/magspoof/wiki">
  <p1 align="center">
   <img src="https://github.com/ElectronicCats/magspoof/assets/122187221/512cbf42-5111-4d4b-96b9-c0e5b9d3bad7" height="300" />
