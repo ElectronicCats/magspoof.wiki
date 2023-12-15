@@ -9,17 +9,13 @@ Here you will find all the information you need to get started emulating magstri
   <img src="https://github.com/ElectronicCats/magspoof/assets/122187221/512cbf42-5111-4d4b-96b9-c0e5b9d3bad7" height="300" />
  </p1>
 
-<div align="center">
-<sup><sub>MagSpoof V4, top view</sub></sup>
-</div>
-
  <p2 align="center">
   <img src="https://github.com/ElectronicCats/magspoof/assets/122187221/2ee28496-1aa1-4534-b459-5c4312e0560c" height="300" />
  </p2>
 </a>
 
 <div align="center">
-<sup><sub>MagSpoof V4, bottom view</sub></sup>
+<sup><sub>MagSpoof V4, top view and bottom view</sub></sup>
 </div>
 
                                              Find yours in our official store!
