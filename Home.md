@@ -22,6 +22,6 @@ Here you will find all the information you need to get started emulating magstri
 
 <a href="https://electroniccats.com/store/magspoof-v4/">
   <p align="center">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104" />
+  <img src="https://github.com/ElectronicCats/magspoof/assets/122187221/7bce4ed9-b3fa-47b6-a409-e554597693c4" height="104" />
   </p>
 </a>
