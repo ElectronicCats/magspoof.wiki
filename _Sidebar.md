@@ -42,4 +42,3 @@
   * [Is it possible to intercept data with my MagSpoof?](https://github.com/ElectronicCats/magspoof/wiki/7.-FAQs#it-is-possible-to-intercept-data-with-my-magspoof)
   * [What can I do if the coil desolders from the board?](https://github.com/ElectronicCats/magspoof/wiki/7.-FAQs#what-can-i-do-if-the-coil-desolders-from-the-board)
   * [My board is not being detected by my PC](https://github.com/ElectronicCats/magspoof/wiki/7.-FAQs#my-board-is-not-being-detected-by-my-pc)
-  * [Contact Us](https://github.com/ElectronicCats/magspoof/wiki/7.-FAQs#my-question-is-not-here-%EF%B8%8F)
