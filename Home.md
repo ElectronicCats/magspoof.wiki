@@ -6,11 +6,11 @@ Here you will find all the information you need to get started emulating magstri
 
 <a href="https://github.com/ElectronicCats/magspoof/wiki">
  <p1>
-  <img align="center" src="https://github.com/user-attachments/assets/3f160b5a-c053-4b29-aa77-39914cad6678" height="350" />
+  <img align="center" src="https://github.com/user-attachments/assets/3f160b5a-c053-4b29-aa77-39914cad6678" height="300" />
  </p1>
 
  <p2>
-  <img align="center" src="https://github.com/user-attachments/assets/2b5952f8-ed05-4a6b-9449-90f97c2e7ac9" height="350" />
+  <img align="center" src="https://github.com/user-attachments/assets/2b5952f8-ed05-4a6b-9449-90f97c2e7ac9" height="300" />
  </p2>
 </a>
 
