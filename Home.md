@@ -5,14 +5,14 @@
 Here you will find all the information you need to get started emulating magstripe cards.
 
 <a href="https://github.com/ElectronicCats/magspoof/wiki">
- <p1>
-  <img align="center" src="https://github.com/user-attachments/assets/3f160b5a-c053-4b29-aa77-39914cad6678" height="270" />
- </p1>
+  <p align="center">
+    <img src="https://github.com/user-attachments/assets/3f160b5a-c053-4b29-aa77-39914cad6678" height="270" />
+  </p>
 
- <p2>
-  <img align="center" src="https://github.com/user-attachments/assets/2b5952f8-ed05-4a6b-9449-90f97c2e7ac9" height="270" />
- </p2>
-</a>
+<a href="https://github.com/ElectronicCats/magspoof/wiki">
+  <p align="center">
+    <img src="https://github.com/user-attachments/assets/2b5952f8-ed05-4a6b-9449-90f97c2e7ac9" height="270" />
+  </p>
 
 <div align="center">
 <sup><sub>MagSpoof V5, top view and bottom view</sub></sup>
