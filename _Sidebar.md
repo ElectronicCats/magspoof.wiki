@@ -34,14 +34,13 @@
   * [Driver for Windows](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4#driver-for-windows)
 
 * [**First Steps with MagSpoof V5**](https://github.com/ElectronicCats/magspoof/wiki/6.-First-Steps-with-MagSpoof-V5)
-  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/6.-First-Steps-with-MagSpoof-V5#installing-arduino-ide)
-  * [Installing WCH Core](https://github.com/ElectronicCats/magspoof/wiki/6.-First-Steps-with-MagSpoof-V5#installing-wch-boards-core)
-  * [Driver for Windows](https://github.com/ElectronicCats/magspoof/wiki/6.-First-Steps-with-MagSpoof-V5#driver-for-windows)
+  * [New features available only on MagSpoof V5](https://github.com/ElectronicCats/magspoof/wiki/6.-First-Steps-with-MagSpoof-V5#new-features-available-only-on-magspoof-v5)
+  * [Important information when programming MagSpoof V5](https://github.com/ElectronicCats/magspoof/wiki/6.-First-Steps-with-MagSpoof-V5#important-information-when-programming-magspoof-v5)
 
 * [**Examples**](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples)
   * [MagSpoof V3](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#magspoog-v3)
   * [MagSpoof V4](https://github.com/ElectronicCats/magspoof/wiki/6.-Examples#magspoof-v4)
   * [features available on MagSpoof V4/V5](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#features-available-on-magspoof-v4v5)
-  * [New features available only on MagSpoof V5](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#new-features-available-only-on-magspoof-v5)
+
 
 * [**FAQs**](https://github.com/ElectronicCats/magspoof/wiki/7.-FAQs)
