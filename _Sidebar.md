@@ -38,8 +38,7 @@
   * [Driver for windows](https://github.com/ElectronicCats/magspoof/wiki/6.-Updating-MagSpoof-V4-and-V5#driver-for-windows)
 
 * [**Examples**](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples)
-  * [MagSpoog V3](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#magspoog-v3)
-  * [MagSpoof V4](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#magspoof-v4)
+  * [Guide to obtain, save and spoof your magnetic stripes cards](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#guide-to-obtain-save-and-spoof-your-magnetic-stripes-cards)
   * [Features available on MagSpoof V4/V5](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#features-available-on-magspoof-v4v5)
 
 
