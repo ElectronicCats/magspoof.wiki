@@ -42,4 +42,4 @@
   * [Features available on MagSpoof V4/V5](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#features-available-on-magspoof-v4v5)
 
 
-* [**FAQs**](https://github.com/ElectronicCats/magspoof/wiki/7.-FAQs)
+* [**FAQs**](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs)
