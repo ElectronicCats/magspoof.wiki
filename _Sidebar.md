@@ -21,11 +21,6 @@
 * [**Understanding MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof)
   * [Using the battery](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof#using-the-battery)
   * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof#bootloader-mode)
-
-* [**First Steps with MagSpoof V3**](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3)
-  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-arduino-ide)
-  * [Installing Electronic Cats Boards Core](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-electronic-cats-boards-core)
-  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#bootloader-mode)
  
 * [**First Steps with MagSpoof V4 and V5**](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5)
   * [New features available](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5#new-features-available)
@@ -48,3 +43,11 @@
   * [My board is not being detected by my PC](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#my-board-is-not-being-detected-by-my-pc)
   * [I need a case](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#i-need-a-case)
   * [My question is not here!](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#my-question-is-not-here-%EF%B8%8F)
+
+***
+## Legacy
+
+* [**First Steps with MagSpoof V3**](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3)
+  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-arduino-ide)
+  * [Installing Electronic Cats Boards Core](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-electronic-cats-boards-core)
+  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#bootloader-mode)
