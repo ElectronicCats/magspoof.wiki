@@ -26,3 +26,83 @@ Additionally, MagSpoof comes with exposed [UART](https://es.wikipedia.org/wiki/U
 > [!Important]
 > The microcontroller on this board runs at 3.3V, which means that you must never apply more than 3.3V to its Digital and Analog pins.
 
+<table><thead>
+  <tr>
+    <th colspan="4">Board</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td>Name</td>
+    <td colspan="3">MagSpoof</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Microcontroller</b></td>
+  </tr>
+  <tr>
+    <td colspan="4"><a href="https://www.wch-ic.com/downloads/CH552DS1_PDF.html">CH552G</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>USB connector</b></td>
+  </tr>
+  <tr>
+    <td colspan="4">USB-C</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Communication</b></td>
+  </tr>
+  <tr>
+    <td>UART</td>
+    <td colspan="3">Yes</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Power</b></td>
+  </tr>
+  <tr>
+    <td>I/O Voltage</td>
+    <td colspan="3">3.3V</td>
+  </tr>
+  <tr>
+    <td>Supported battery</td>
+    <td colspan="3">Single Cell Li-Ion/LiPo</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Clock speed</b></td>
+  </tr>
+  <tr>
+    <td>Main Processor</td>
+    <td colspan="3">CH552 up to 24 MHz</td>
+  </tr>
+  <tr>
+    <td colspan="4"><b><b>Memory</b></b></td>
+  </tr>
+  <tr>
+    <td>CCH52</td>
+    <td colspan="3">1KB </td>
+  </tr>
+ <tr>
+    <td>EEPROM</td>
+    <td colspan="3">16KB </td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>Dimensions</b></td>
+  </tr>
+  <tr>
+    <td>Width</td>
+    <td colspan="3">32.5 mm</td>
+  </tr>
+  <tr>
+    <td>Length</td>
+    <td colspan="3">76.5 mm</td>
+  </tr>
+</tbody></table>
+
+## Downloadable resources
+
+<table>
+  <thead>
+    <tr>
+      <td style="padding-right: 20px;"><a href="https://github.com/ElectronicCats/magspoof/tree/CH55/V5/Hw"><b>CAD Files</b></a></td>
+      <td><a href="https://github.com/ElectronicCats/magspoof/tree/CH55/V5/Case"><b>3D Case Files</b></a></td>
+    </tr>
+  </thead>
+</table>
