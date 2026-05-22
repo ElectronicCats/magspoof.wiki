@@ -11,6 +11,16 @@
 
 ***
 
+# [**Understanding MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof)
+  - [****MagSpoof Overview****](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#magspoof-overview)
+  - [****Turning ON MagSpoof****](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#turning-on-magspoof)
+  - [****MagSpoof and its different modules****](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#magspoof-and-its-different-modules)
+    - [CH552G](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#ch552g)
+    - [TC4422](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#tc4424)
+  - [****Magnetic Stripes****](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#magnetic-stripes)
+  - [****MagSpoof Versions****](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#magspoof-versions)
+
+***
 
 
 * [**Understanding Magnetic Stripes**](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-Magnetic-Stripes)
