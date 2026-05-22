@@ -21,21 +21,25 @@
   - [****MagSpoof Versions****](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#magspoof-versions)
 
 ***
+
+# [**How to flash your MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki/3.-How-to-flash-your-MagSpoof)
+  - [**Bootloader Mode**](https://github.com/ElectronicCats/magspoof/wiki/3.-How-to-flash-your-MagSpoof#bootloader-mode)
+  - [**Driver installation**](https://github.com/ElectronicCats/magspoof/wiki/3.-How-to-flash-your-MagSpoof#driver-installation)
+  - [**Upload the MagSpoof firmware**](https://github.com/ElectronicCats/magspoof/wiki/3.-How-to-flash-your-MagSpoof#upload-the-magspoof-firmware)
+
+***
  
 * [**First Steps with MagSpoof V4 and V5**](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5)
   * [New features available](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5#new-features-available)
   * [Important information when programming MagSpoof V5](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5#important-information-when-programming-magspoof-v5)
 
-* [**Updating MagSpoof V4 and V5**](https://github.com/ElectronicCats/magspoof/wiki/6.-Updating-MagSpoof-V4-and-V5)
-  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/6.-Updating-MagSpoof-V4-and-V5#installing-arduino-ide)
-  * [Installing WCH Boards core](https://github.com/ElectronicCats/magspoof/wiki/6.-Updating-MagSpoof-V4-and-V5#installing-wch-boards-core)
-  * [Bootloader Mode](https://github.com/ElectronicCats/magspoof/wiki/6.-Updating-MagSpoof-V4-and-V5#bootloader-mode)
-  * [Driver for windows](https://github.com/ElectronicCats/magspoof/wiki/6.-Updating-MagSpoof-V4-and-V5#driver-for-windows)
+***
 
 * [**Examples**](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples)
   * [Guide to obtain, save and spoof your magnetic stripes cards](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#guide-to-obtain-save-and-spoof-your-magnetic-stripes-cards)
   * [Features available on MagSpoof V4/V5](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#features-available-on-magspoof-v4v5)
 
+***
 
 * [**FAQs**](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs)
   * [It is possible to intercept data with my MagSpoof?](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#it-is-possible-to-intercept-data-with-my-magspoof)
