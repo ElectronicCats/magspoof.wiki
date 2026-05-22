@@ -21,25 +21,6 @@
   - [****MagSpoof Versions****](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-MagSpoof#magspoof-versions)
 
 ***
-
-
-* [**Understanding Magnetic Stripes**](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-Magnetic-Stripes)
-  * [How does a magstripe work?](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-Magnetic-Stripes#how-does-a-magstripe-work)
-
-* [**MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof)
-  * [What is MagSpoof?](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#what-is-magspoof)
-  * [Tech Specs](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#tech-specs)
-  * [Pinout](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#pinout)
-    * [Pinout notes](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#pinout-notes)
-  * [Schematics](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#schematics)
-  * [Hardware differences](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#hardware-differences-among-all-magspoof-versions)
-    * [DIY Version by Samy Kamkar](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#diy-version-by-samy-kamkar)
-    * [Hardware V1](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#hardware-v1)
-    * [Hardware V3](https://github.com/ElectronicCats/magspoof/wiki/2.-MagSpoof#hardware-v3)
-
-* [**Understanding MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof)
-  * [Using the battery](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof#using-the-battery)
-  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/3.-Understanding-MagSpoof#bootloader-mode)
  
 * [**First Steps with MagSpoof V4 and V5**](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5)
   * [New features available](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5#new-features-available)
