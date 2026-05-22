@@ -2,7 +2,16 @@
     <img src="https://github.com/ElectronicCats/CayenneLPP/assets/107638696/7b9770c8-291a-43e6-b48e-32f049da0ec4" width=100%>
 </p>
 
-* [**Home**](https://github.com/ElectronicCats/magspoof/wiki)
+***
+
+# [**MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki)
+  - [**Features**](https://github.com/ElectronicCats/magspoof/wiki#features)
+  - [**Technical Specifications**](https://github.com/ElectronicCats/magspoof/wiki#technical-specifications)
+  - [**Downloadable resources**](https://github.com/ElectronicCats/magspoof/wiki#downloadable-resources)
+
+***
+
+
 
 * [**Understanding Magnetic Stripes**](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-Magnetic-Stripes)
   * [How does a magstripe work?](https://github.com/ElectronicCats/magspoof/wiki/1.-Understanding-Magnetic-Stripes#how-does-a-magstripe-work)
