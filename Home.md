@@ -47,6 +47,12 @@ Additionally, MagSpoof comes with exposed [UART](https://es.wikipedia.org/wiki/U
     <td colspan="4"><a href="https://www.wch-ic.com/downloads/CH552DS1_PDF.html">CH552G</td>
   </tr>
   <tr>
+    <td colspan="4"><b>Coil driver</b></td>
+  </tr>
+  <tr>
+    <td colspan="4"><a href="https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/21421E.pdf">TC4422</td>
+  </tr>
+  <tr>
     <td colspan="4"><b>USB connector</b></td>
   </tr>
   <tr>
@@ -82,7 +88,7 @@ Additionally, MagSpoof comes with exposed [UART](https://es.wikipedia.org/wiki/U
   </tr>
   <tr>
     <td>CCH52</td>
-    <td colspan="3">1KB </td>
+    <td colspan="3">1KB xRAM, 256 iRAM</td>
   </tr>
  <tr>
     <td>EEPROM</td>
