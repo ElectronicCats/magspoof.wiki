@@ -11,6 +11,11 @@
   </a>
 </p>
 
+> [!Warning]
+> MagSpoof is a wireless penetration testing tool intended solely for use in authorized security audits, where such usage is permitted by applicable laws and regulations. Before utilizing this tool, it is crucial to ensure compliance with all relevant legal requirements and obtain appropriate permissions from the relevant authorities.
+>
+> It is essential to note that the board does not provide any means or authorization to utilize credit cards or engage in any financial transactions that are not legally authorized. Electronic Cats holds no responsibility for any unauthorized use of the tool or any resulting damages.
+
 ## Features
 
 MagSpoof by Electronic Cats is a device that can spoof/emulate any [magnetic stripe](https://en.wikipedia.org/wiki/Digital_card#:~:text=A%20magnetic%20stripe%20card%20is,past%20a%20magnetic%20reading%20head.) or credit card. It can work "wirelessly", even on **standard magstripe/credit card readers**, by generating a strong [electromagnetic field](https://en.wikipedia.org/wiki/Electromagnetic_field) that emulates a traditional magnetic stripe card.
@@ -21,10 +26,7 @@ You can use the tool **https://magspoof.wardriving.lat/** to start working with 
 
 Additionally, MagSpoof comes with exposed [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter) pins to which you can connect an external magstripe reader; this way, MagSpoof can directly load the data received by the reader, making it an all-in-one tool.
 
-> [!Warning]
-> MagSpoof is a wireless penetration testing tool intended solely for use in authorized security audits, where such usage is permitted by applicable laws and regulations. Before utilizing this tool, it is crucial to ensure compliance with all relevant legal requirements and obtain appropriate permissions from the relevant authorities.
->
-> It is essential to note that the board does not provide any means or authorization to utilize credit cards or engage in any financial transactions that are not legally authorized. Electronic Cats holds no responsibility for any unauthorized use of the tool or any resulting damages.
+
 
 ## Technical Specifications
 
