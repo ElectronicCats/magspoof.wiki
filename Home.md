@@ -7,7 +7,7 @@
     <img src="https://github.com/user-attachments/assets/2b5952f8-ed05-4a6b-9449-90f97c2e7ac9" width=85% />
   </a>
   <a href="https://electroniccats.com/store/magspoof-v4/">
-   <img src="https://github.com/ElectronicCats/magspoof/assets/122187221/7bce4ed9-b3fa-47b6-a409-e554597693c4" height=20% />
+   <img src="https://github.com/ElectronicCats/magspoof/assets/122187221/7bce4ed9-b3fa-47b6-a409-e554597693c4" width=25% />
   </a>
 </p>
 
