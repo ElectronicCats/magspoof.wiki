@@ -22,36 +22,34 @@
 
 ***
 
-# [**How to flash your MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki/3.-How-to-flash-your-MagSpoof)
-  - [**Bootloader Mode**](https://github.com/ElectronicCats/magspoof/wiki/3.-How-to-flash-your-MagSpoof#bootloader-mode)
-  - [**Driver installation**](https://github.com/ElectronicCats/magspoof/wiki/3.-How-to-flash-your-MagSpoof#driver-installation)
-  - [**Upload the MagSpoof firmware**](https://github.com/ElectronicCats/magspoof/wiki/3.-How-to-flash-your-MagSpoof#upload-the-magspoof-firmware)
+# [**How to flash your MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki/2.-How-to-flash-your-MagSpoof)
+  - [**Bootloader Mode**](https://github.com/ElectronicCats/magspoof/wiki/2.-How-to-flash-your-MagSpoof#bootloader-mode)
+  - [**Driver installation**](https://github.com/ElectronicCats/magspoof/wiki/2.-How-to-flash-your-MagSpoof#driver-installation)
+  - [**Upload the MagSpoof firmware**](https://github.com/ElectronicCats/magspoof/wiki/2.-How-to-flash-your-MagSpoof#upload-the-magspoof-firmware)
 
 ***
  
-* [**First Steps with MagSpoof V4 and V5**](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5)
-  * [New features available](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5#new-features-available)
-  * [Important information when programming MagSpoof V5](https://github.com/ElectronicCats/magspoof/wiki/5.-First-Steps-with-MagSpoof-V4-and-V5#important-information-when-programming-magspoof-v5)
+# [**Setup your MagSpoof**](https://github.com/ElectronicCats/magspoof/wiki/3.-Setup-your-MagSpoof)
+  - [**First steps**](https://github.com/ElectronicCats/magspoof/wiki/3.-Setup-your-MagSpoof#first-steps)
+  - [**MagSpoof Web Serial Client**](https://github.com/ElectronicCats/magspoof/wiki/3.-Setup-your-MagSpoof#magspoof-web-serial-client)
+  - [**MagSpoof CLI**](https://github.com/ElectronicCats/magspoof/wiki/3.-Setup-your-MagSpoof#magspoof-cli)
 
 ***
 
-* [**Examples**](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples)
-  * [Guide to obtain, save and spoof your magnetic stripes cards](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#guide-to-obtain-save-and-spoof-your-magnetic-stripes-cards)
-  * [Features available on MagSpoof V4/V5](https://github.com/ElectronicCats/magspoof/wiki/7.-Examples#features-available-on-magspoof-v4v5)
+# [**Examples**](https://github.com/ElectronicCats/magspoof/wiki/4.-Examples)
+  * [**Guide to obtain, save, and spoof your magnetic stripe cards**](https://github.com/ElectronicCats/magspoof/wiki/4.-Examples#guide-to-obtain-save-and-spoof-your-magnetic-stripe-cards)
 
 ***
 
-* [**FAQs**](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs)
-  * [It is possible to intercept data with my MagSpoof?](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#it-is-possible-to-intercept-data-with-my-magspoof)
-  * [What can I do if the coil desolders from the board?](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#what-can-i-do-if-the-coil-desolders-from-the-board)
-  * [My board is not being detected by my PC](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#my-board-is-not-being-detected-by-my-pc)
-  * [I need a case](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#i-need-a-case)
-  * [My question is not here!](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#my-question-is-not-here-%EF%B8%8F)
+# [**FAQs**](https://github.com/ElectronicCats/magspoof/wiki/5.-FAQs)
+  * [**It is possible to intercept data with my MagSpoof?**](https://github.com/ElectronicCats/magspoof/wiki/5.-FAQs#is-it-possible-to-intercept-data-with-my-magspoof)
+  * [**What can I do if the coil desolders from the board?**](https://github.com/ElectronicCats/magspoof/wiki/5.-FAQs#what-can-i-do-if-the-coil-desolders-from-the-board)
+  * [**My board is not being detected by my PC**](https://github.com/ElectronicCats/magspoof/wiki/5.-FAQs#my-board-is-not-being-detected-by-my-pc)
+  * [**I need a case**](https://github.com/ElectronicCats/magspoof/wiki/8.-FAQs#i-need-a-case)
 
 ***
-## Legacy
+# Legacy
 
 * [**First Steps with MagSpoof V3**](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3)
-  * [Installing Arduino IDE](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-arduino-ide)
-  * [Installing Electronic Cats Boards Core](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#installing-electronic-cats-boards-core)
-  * [Bootloader mode](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3#bootloader-mode)
+  * [**Installing Guide**](https://github.com/ElectronicCats/magspoof/wiki/First-Steps-with-MagSpoof-V3-(Legacy)#installation-guide)
+  - [**Bootloader Mode**](https://github.com/ElectronicCats/magspoof/wiki/First-Steps-with-MagSpoof-V3-(Legacy)#bootloader-mode)
