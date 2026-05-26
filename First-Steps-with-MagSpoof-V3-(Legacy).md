@@ -1,4 +1,4 @@
-# Installin guide
+# Installation guide
 
 ## Download Arduino IDE
 The Arduino Integrated Development Environment - or Arduino Software (IDE) - contains a text editor for writing code, a message area, a text console, a toolbar with buttons for common functions, and a series of menus. The Arduino Software allows you to write programs and upload them to your board.
@@ -6,7 +6,7 @@ The Arduino Integrated Development Environment - or Arduino Software (IDE) - con
 First, you will need to download and install the Arduino IDE, which you can find [here](https://www.arduino.cc/en/software) available on different OS.
 If needed, specific instructions are mentioned [here](https://www.arduino.cc/en/Guide).
 
-If the installation was successful you should see the next window.
+If the installation was successful, you should see the next window.
 
 <a>
  <p align="center">
