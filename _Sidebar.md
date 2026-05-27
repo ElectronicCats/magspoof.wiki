@@ -50,6 +50,6 @@
 ***
 # Legacy
 
-* [**First Steps with MagSpoof V3**](https://github.com/ElectronicCats/magspoof/wiki/4.-First-Steps-with-MagSpoof-V3)
+* [**First Steps with MagSpoof V3**](https://github.com/ElectronicCats/magspoof/wiki/First-Steps-with-MagSpoof-V3-(Legacy))
   * [**Installing Guide**](https://github.com/ElectronicCats/magspoof/wiki/First-Steps-with-MagSpoof-V3-(Legacy)#installation-guide)
   - [**Bootloader Mode**](https://github.com/ElectronicCats/magspoof/wiki/First-Steps-with-MagSpoof-V3-(Legacy)#bootloader-mode)
