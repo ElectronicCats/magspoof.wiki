@@ -26,6 +26,7 @@
   - [**Bootloader Mode**](https://github.com/ElectronicCats/magspoof/wiki/2.-How-to-flash-your-MagSpoof#bootloader-mode)
   - [**Driver installation**](https://github.com/ElectronicCats/magspoof/wiki/2.-How-to-flash-your-MagSpoof#driver-installation)
   - [**Upload the MagSpoof firmware**](https://github.com/ElectronicCats/magspoof/wiki/2.-How-to-flash-your-MagSpoof#upload-the-magspoof-firmware)
+  - [**Recover MagSpoof (Program CH5552 chip)**](https://github.com/ElectronicCats/magspoof/wiki/2.-How-to-flash-your-MagSpoof#recover-magspoof-program-ch5552-chip)
 
 ***
  
