@@ -22,7 +22,7 @@ MagSpoof by Electronic Cats is a device that can spoof/emulate any [magnetic str
 
 MagSpoof comes with a preloaded firmware that includes a Serial CLI in which you can save and emulate [Track 1](https://en.wikipedia.org/wiki/Digital_card#Track_1) and/or [Track 2](https://en.wikipedia.org/wiki/Digital_card#Track_2) directly from the [RAM](https://en.wikipedia.org/wiki/Random-access_memory) or [EEPROM](https://en.wikipedia.org/wiki/EEPROM) memory.
 
-You can use the tool **https://magspoof.wardriving.lat/** to start working with MagSpoof right away without needing to install any other software.
+You can use the tool **https://magspoof.rf-village-mx.com/** to start working with MagSpoof right away without needing to install any other software.
 
 Additionally, MagSpoof comes with exposed [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter) pins to which you can connect an external magstripe reader; this way, MagSpoof can directly load the data received by the reader, making it an all-in-one tool.
 
